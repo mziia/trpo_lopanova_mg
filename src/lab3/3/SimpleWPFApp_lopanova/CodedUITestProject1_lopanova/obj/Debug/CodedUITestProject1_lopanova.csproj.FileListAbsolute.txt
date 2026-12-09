@@ -1,0 +1,6 @@
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\3\lopanova\SimpleWPFApp_lopanova\CodedUITestProject1_lopanova\bin\Debug\CodedUITestProject1_lopanova.dll
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\3\lopanova\SimpleWPFApp_lopanova\CodedUITestProject1_lopanova\bin\Debug\CodedUITestProject1_lopanova.pdb
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\3\lopanova\SimpleWPFApp_lopanova\CodedUITestProject1_lopanova\obj\Debug\CodedUITestProject1_lopanova.csproj.AssemblyReference.cache
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\3\lopanova\SimpleWPFApp_lopanova\CodedUITestProject1_lopanova\obj\Debug\CodedUITestProject1_lopanova.csproj.CoreCompileInputs.cache
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\3\lopanova\SimpleWPFApp_lopanova\CodedUITestProject1_lopanova\obj\Debug\CodedUITestProject1_lopanova.dll
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\3\lopanova\SimpleWPFApp_lopanova\CodedUITestProject1_lopanova\obj\Debug\CodedUITestProject1_lopanova.pdb
