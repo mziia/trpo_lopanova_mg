@@ -1,0 +1,3 @@
+This is the first conflict version.
+Branch: CONFLICT-1
+Author: Lopanova
