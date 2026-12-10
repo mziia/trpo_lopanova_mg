@@ -1,0 +1,6 @@
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\1\lopanova\Bank_lopanova\Bank_lopanova\bin\Debug\Bank_lopanova.exe.config
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\1\lopanova\Bank_lopanova\Bank_lopanova\bin\Debug\Bank_lopanova.exe
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\1\lopanova\Bank_lopanova\Bank_lopanova\bin\Debug\Bank_lopanova.pdb
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\1\lopanova\Bank_lopanova\Bank_lopanova\obj\Debug\Bank_lopanova.csproj.CoreCompileInputs.cache
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\1\lopanova\Bank_lopanova\Bank_lopanova\obj\Debug\Bank_lopanova.exe
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\1\lopanova\Bank_lopanova\Bank_lopanova\obj\Debug\Bank_lopanova.pdb

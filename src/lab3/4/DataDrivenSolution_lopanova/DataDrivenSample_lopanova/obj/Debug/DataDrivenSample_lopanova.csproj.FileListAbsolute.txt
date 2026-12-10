@@ -1,0 +1,7 @@
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\4\lopanova\DataDrivenSolution_lopanova\DataDrivenSample_lopanova\bin\Debug\DataDrivenSample_lopanova.dll
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\4\lopanova\DataDrivenSolution_lopanova\DataDrivenSample_lopanova\bin\Debug\DataDrivenSample_lopanova.pdb
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\4\lopanova\DataDrivenSolution_lopanova\DataDrivenSample_lopanova\obj\Debug\DataDrivenSample_lopanova.csproj.CoreCompileInputs.cache
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\4\lopanova\DataDrivenSolution_lopanova\DataDrivenSample_lopanova\obj\Debug\DataDrivenSample_lopanova.dll
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\4\lopanova\DataDrivenSolution_lopanova\DataDrivenSample_lopanova\obj\Debug\DataDrivenSample_lopanova.pdb
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\4\lopanova\DataDrivenSolution_lopanova\DataDrivenSample_lopanova\bin\Debug\data_lopanova.csv
+C:\Отчёты\1мАУД-1\Технология разработки программного обеспечения\Лаба3\4\lopanova\DataDrivenSolution_lopanova\DataDrivenSample_lopanova\obj\Debug\DataDrivenSample_lopanova.csproj.AssemblyReference.cache
